@@ -5,7 +5,7 @@
 
 
 ## About
-Hi, I'm Abduli Pütz, a software developer and Information Technology Assistant (ITA) student from Germany. I'm focused on building software across web development, backend systems, databases, and developer tools, working primarily with C#, JavaScript, React, and SQL. I build independent projects to explore ideas, solve real problems, and deepen my understanding of software engineering. I'm interested in the intersection of technology, product, and developer experience, with the long-term goal of building software that people actually want to use.
+Hey, I'm Abduli Pütz, a dev from Germany. I'm doing my training as an ITA (Informationstechnischer Assistent) and spend most of my free time building stuff with C#, JavaScript, React and SQL. Web, backend, databases, dev tools, I like messing around with all of it. Most of my projects start with a random idea or something that annoys me, and I just build it to see if it works (and learn a ton along the way). Long-term, I want to make software that people actually enjoy using, not just something that technically works.
 
 
 ## Projects
